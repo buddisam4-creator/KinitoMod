@@ -1,0 +1,10 @@
+[1mdiff --git a/src/lib/brand.js b/src/lib/brand.js[m
+[1mindex 5e0b0176f..8a6233a07 100644[m
+[1m--- a/src/lib/brand.js[m
+[1m+++ b/src/lib/brand.js[m
+[36m@@ -1,4 +1,4 @@[m
+ // Legacy export format because this is used by some build-time scripts stuck in the past.[m
+ module.exports = {[m
+[31m-    APP_NAME: 'TurboWarp'[m
+[32m+[m[32m    APP_NAME: 'KinitoMod'[m
+ };[m
